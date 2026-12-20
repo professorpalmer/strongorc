@@ -1,0 +1,12 @@
+{
+  "api": {
+    "skipped(root)": "sorted list of meter ids whose kwh is not an integer",
+    "total(root)": "sum of kwh over readings whose kwh is an integer"
+  },
+  "package": "meter",
+  "readings": "state/readings/*.json",
+  "report": {
+    "path": "state/report.json",
+    "rule": "status is complete only when skipped is empty, else partial; list skipped ids"
+  }
+}

@@ -29,7 +29,7 @@ REQUIRED_ENTRY_KEYS = (
     "comparable_series",
 )
 ALLOWED_SLICES = frozenset(
-    {"core", "hard", "frontier", "brutal", "native", "ladder", "reason", "holdout"}
+    {"core", "hard", "frontier", "brutal", "native", "ladder", "reason", "conduct", "holdout"}
 )
 DATE_KEYS = frozenset({"date"})
 PATHISH_KEYS = frozenset({"run_dir", "runs_dir", "runs_root", "path"})

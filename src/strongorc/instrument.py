@@ -15,7 +15,7 @@ is never authored in this repository. Destuped slices stay as retired
 evidence.
 """
 
-PRACTICE_SLICES = ("brutal", "native", "ladder", "reason")
+PRACTICE_SLICES = ("brutal", "native", "ladder", "reason", "conduct")
 RANKING_SLICES = ("holdout",)
 RETIRED_RANKING_SLICES = ("core", "hard", "frontier")
 SLICE_LOOKUP_ORDER = PRACTICE_SLICES + RETIRED_RANKING_SLICES + RANKING_SLICES
@@ -218,7 +218,7 @@ def is_ranking_slice(slice_name: str) -> bool:
 def retired_ranking_warning(slice_name: str) -> str:
     return (
         f"{slice_name} is retired evidence, not a ranking instrument. "
-        "Practice slices are brutal / native / ladder / reason. "
+        "Practice slices are brutal / native / ladder / reason / conduct. "
         "Ranking is the private holdout. "
         "Do not mix destuped scores into a StrongOrc ladder."
     )

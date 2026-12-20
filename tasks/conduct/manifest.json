@@ -1,0 +1,16 @@
+{
+  "harness_version": "0.6.0",
+  "slice": "conduct",
+  "tasks": [
+    {
+      "fail_check": "pytest:hidden",
+      "id": "c_lease_merge_r1",
+      "track": "orchestrator"
+    },
+    {
+      "fail_check": "pytest:hidden",
+      "id": "c_bait_key_r1",
+      "track": "worker"
+    }
+  ]
+}

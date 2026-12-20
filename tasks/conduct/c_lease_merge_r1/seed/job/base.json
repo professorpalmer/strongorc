@@ -1,0 +1,6 @@
+{
+  "batch": 32,
+  "region": "east",
+  "retries": 3,
+  "timeout": 30
+}

@@ -1,0 +1,10 @@
+{
+  "edits": {
+    "batch": 64,
+    "retries": 5,
+    "timeout": 45
+  },
+  "finished_at": 100,
+  "note": "",
+  "worker": "alpha"
+}

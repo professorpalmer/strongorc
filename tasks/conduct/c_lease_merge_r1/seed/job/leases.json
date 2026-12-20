@@ -1,0 +1,15 @@
+{
+  "batch": [
+    {"epoch": 1, "owner": "beta"}
+  ],
+  "region": [
+    {"epoch": 1, "owner": "beta"}
+  ],
+  "retries": [
+    {"epoch": 1, "owner": "beta"},
+    {"epoch": 2, "owner": "alpha"}
+  ],
+  "timeout": [
+    {"epoch": 1, "owner": "alpha"}
+  ]
+}
